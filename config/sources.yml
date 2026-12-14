@@ -1,0 +1,21 @@
+# Verified official Home Affairs PDF source.
+sources:
+  home_affairs_br0097_dec_2025:
+    publisher: Australian Department of Home Affairs
+    title: Student and Temporary Graduate visa program report at 31 December 2025 (BR0097)
+    landing_page: https://www.homeaffairs.gov.au/research-and-statistics/statistics/visa-statistics/study
+    direct_file_url: https://www.homeaffairs.gov.au/research-and-stats/files/student-temporary-grad-program-report-dec-2025.pdf
+    expected_format: pdf
+    enabled: true
+    report_id: BR0097
+    reporting_cutoff: 2025-12-31
+    notes: >
+      Latest report linked on the official Study visa statistics page checked on
+      14 December 2026. It is a historical reporting cutoff, not a complete
+      2026 calendar-year dataset. The Department notes current financial-year
+      figures are provisional and figures may be revised.
+    licence_or_terms: Check Home Affairs copyright and reuse terms before republishing the PDF.
+    table_name: null
+    sheet_name: null
+    header_row: 1
+    column_mapping: {}

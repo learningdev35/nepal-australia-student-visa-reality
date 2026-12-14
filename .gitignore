@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/raw/**
+!data/raw/.gitkeep
+data/processed/**
+!data/processed/.gitkeep
+stories/dipak/private/**
+*.mp3
+*.m4a
+*.wav
+*.docx
+*.pdf
+.DS_Store

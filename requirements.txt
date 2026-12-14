@@ -1,0 +1,9 @@
+
+streamlit
+pandas
+plotly
+pyyaml
+requests
+openpyxl
+pyarrow
+pymupdf
