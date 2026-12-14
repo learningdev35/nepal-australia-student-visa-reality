@@ -1,0 +1,12 @@
+
+country,period,sector,location,applicant_scope,grants,refusals,grant_rate,refusal_rate,source_id,verification
+Nepal,Jul-Oct 2025,Higher Education,Offshore,Primary,5340,343,94.0,6.0,UEM,Secondary source checked
+Nepal,Jul-Oct 2026,Higher Education,Offshore,Primary,503,2973,14.5,85.5,UEM,Secondary source checked
+China,Jul-Oct 2025,Higher Education,Offshore,Primary,,,94.6,5.4,UEM,Secondary source checked
+China,Jul-Oct 2026,Higher Education,Offshore,Primary,,,96.2,3.8,UEM,Secondary source checked
+Pakistan,Jul-Oct 2025,Higher Education,Offshore,Primary,,,57.2,42.8,UEM,Secondary source checked
+Pakistan,Jul-Oct 2026,Higher Education,Offshore,Primary,,,61.1,38.9,UEM,Secondary source checked
+Nepal,FY2025-26,All sectors,All locations,Unconfirmed,22892,12826,64.1,35.9,PREVIEW,Pending verification
+All countries,FY2025-26,All sectors,All locations,Primary,,,78.8,21.2,PREVIEW,Pending verification
+All countries,Jul-Oct 2025,All sectors,All locations,Primary,,,80.0,20.0,UEM,Secondary source checked
+All countries,Jul-Oct 2026,All sectors,All locations,Primary,,,75.2,24.8,UEM,Secondary source checked
